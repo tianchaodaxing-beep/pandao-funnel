@@ -1,8 +1,8 @@
 {
   "name": "pandao-funnel",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "private": true,
-  "description": "按同一统计范围录入客户阶段人数，比较转化与成交金额。",
+  "description": "按同一统计范围录入客户阶段人数，比较转化率、客单价与每条线索价值。",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "node --test tests/*.test.cjs"

@@ -2,7 +2,7 @@
 
 [Simplified Chinese](README.md) · English
 
-Compare customer stage conversion and won value within one reporting scope.
+Enter stage counts for one scope and compare conversion, average order value and value per lead.
 
 Runs locally in your browser. No account or paid API is required. Demo data is fictional.
 
@@ -14,7 +14,8 @@ Download and extract the ZIP, then open `index.html`. On Windows you can double-
 
 1. Choose one currency and reporting groups.
 2. Enter leads, contacted customers, quoted customers, won customers and won value.
-3. Analyze conversion, compare groups and export.
+3. Results recalculate as you type: the first-screen funnel shows the three stage rates and the KPI cards show average order value, the weakest step and the best channel.
+4. Try the three presets in the header, use Undo for the last step, copy the weekly recap into your team chat, or print an A4 recap.
 
 ## Files and data
 
@@ -30,7 +31,7 @@ All stages must use the same reporting scope, with non-increasing counts. Do not
 
 Run `npm test` with Node.js 20 or later. Using the page requires no Node.js installation or runtime dependency.
 
-Version 1.0.5 fixes year-end date handling.
+Version 1.1.0 shows average order value, the three stage rates, value per lead and the weakest step on the first screen, and adds three presets, one-step undo, live recalculation, a copyable recap and A4 printing. Version 1.0.5 fixed year-end date handling.
 
 Starting with version 1.0.5, the tool is free for personal and non-commercial use. Commercial use requires a separate written license. Contact [tianchaodaxing@gmail.com](mailto:tianchaodaxing@gmail.com).
 

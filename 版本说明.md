@@ -1,3 +1,15 @@
+# 1.1.0
+
+## 简体中文
+
+首屏漏斗图和 KPI 卡补上客单价、三段转化率、每条线索价值、最弱环节与最佳渠道；新增三套预设、一步撤销、实时重算、复盘话术复制和 A4 打印；界面改为明净白瓷旗舰版式。
+
+## English
+
+The first-screen funnel and KPI cards now show average order value, the three stage rates, value per lead, the weakest step and the best channel. Added three presets, one-step undo, live recalculation, a copyable recap and A4 printing. The interface uses the light porcelain flagship layout.
+
+Project: Customer funnel analyzer.
+
 # 1.0.5
 
 Version 1.0.5 fixes year-end date handling. Only the shared date parser changed. The calculations in this tool are unchanged.

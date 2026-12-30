@@ -1,2 +1,15 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="按同一统计范围录入客户阶段人数，比较转化与成交金额。"><meta name="color-scheme" content="light"><title>客户转化分析器 · PANDAO</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extended.css"></head><body><noscript>请启用浏览器的脚本功能后使用此工具。</noscript><script src="vendor/xlsx.full.min.js"></script><script src="core.js"></script><script src="i18n.js"></script><script src="ui.js"></script><script src="planning.js"></script><script src="editor.js"></script><script src="app.js"></script></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>客户转化 · PANDAO</title><link rel="stylesheet" href="growth.css"></head>
+<body><header><div><strong><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#2669ee"/><path d="M6 9H26L22 14H10ZM11 16H21L18 20H14ZM14 22H18V25H14Z" fill="white"/></svg>PANDAO <span>客户转化</span></strong><nav><button>增长总览</button><button>渠道诊断</button><button>数据录入</button></nav><div class="actions"><button id="save">保存 JSON</button><button id="load">还原</button></div></div></header>
+<main><div class="bar"><h1>增长仪表盘</h1><div class="controls"><label>统计周期 <select id="period"></select></label><label>目标 CAC ¥ <input id="target" type="number" min=".01" step=".01"></label><button class="primary" id="print">打印复盘单</button></div></div>
+<section id="home"><div id="cards"></div>
+<div id="paper"><h2>近八期获客效率</h2><div class="legend"><span>单客成本 (¥)</span><span>转化率 (%)</span><span id="paperGoal"></span></div><canvas></canvas></div><div class="panels"><article><div class="bar"><h2>获客效率</h2><div class="switch"><button>周期趋势</button><button>渠道对比</button></div></div>
+<div class="legend"><span>单客成本 (¥)</span><span>转化率 (%)</span><span id="goal"></span></div>
+<div class="plot"><canvas></canvas><div id="tip" hidden></div></div></article>
+<article><h2>转化漏斗</h2><div id="stages"></div></article></div>
+<article id="summary"></article></section>
+<section id="diagnosis" hidden><article id="details"></article><article id="budget"></article><article id="more"></article></section>
+<section id="editor" hidden><article><div class="bar"><h2>渠道与周期</h2><div><button id="template">下载模板</button> <button id="import">导入 XLSX / CSV</button></div></div>
+<p>按时间先后录入，周期内分组名唯一。上期三列留空时，自动沿用前一周期同渠道数据。金额单位为元。</p>
+<div class="scroll"><table id="grid"></table></div><footer><button id="add">＋ 添加分组</button> <button id="apply" class="primary">应用数据</button> <button id="reset">撤销编辑</button> <a href="classic.html" target="_blank" rel="noopener">原版漏斗工具 ↗</a></footer></article></section>
+<div role="alert" id="notice"></div><input type="file" hidden id="file">
+</main><script src="vendor/xlsx.full.min.js"></script><script src="planning.js"></script><script src="growth.js"></script><script src="dashboard.js"></script></body></html>
